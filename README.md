@@ -1,10 +1,6 @@
 # Overheard
 
-**Keeps the conversations you have with other players, and lets you mark the good moments while you record or stream.**
-
-You're doing a long quest with a stranger, nothing happens for twenty minutes, and then they start telling you about their job, their city, the weirdest night of their life. Overheard keeps that conversation, cleaned up, so you can read it again later, copy it, or find the exact moment in your recording.
-
-Made by a streamer, for people who record or stream WoW.
+A WoW Forever addon that saves the conversations you have with other players and lets you mark moments with a key, so you can find them later in your recording or stream.
 
 ## What it does
 

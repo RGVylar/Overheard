@@ -25,16 +25,3 @@ Marks are also kept in a flat list in `WTF\Account\<account>\SavedVariables\Over
 ## Privacy
 
 Everything stays on your computer, in your SavedVariables. Nothing is sent anywhere. If you publish a conversation, ask the other player first and hide their name.
-
----
-
-## En español
-
-Overheard guarda las conversaciones que tienes con otros jugadores y te deja marcar los buenos momentos mientras grabas o haces directo.
-
-- **Guarda tus conversaciones** de decir, grupo, banda y susurros. Cinco minutos de silencio cierran una. Solo se quedan las que tú también hablaste, y en /decir solo la gente que habló contigo.
-- **Marca el momento** con una tecla (Atajos > Accesorios > Overheard) o con `/overheard mark [nota]`. La marca queda con la hora exacta para encontrarla en la grabación.
-- **Cópiala limpia** desde la ventana (`/overheard`) con Ctrl+A y Ctrl+C. Con *Ocultar los nombres de los demás* salen como Jugador 1, Jugador 2…
-- **El registro del chat de WoW** (`Logs\WoWChatLog.txt`) se activa solo cada vez que entras.
-
-Todo se queda en tu ordenador. Si publicas una conversación, pregunta antes al otro jugador y oculta su nombre.

@@ -24,4 +24,4 @@ Marks are also kept in a flat list in `WTF\Account\<account>\SavedVariables\Over
 
 ## Privacy
 
-Everything stays on your computer, in your SavedVariables. Nothing is sent anywhere. If you publish a conversation, ask the other player first and hide their name.
+Everything stays on your computer, in your SavedVariables. Nothing is sent anywhere.

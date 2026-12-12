@@ -5,16 +5,16 @@ A WoW Forever addon that saves the conversations you have with other players and
 ## What it does
 
 - **Keeps your conversations.** Say, party, raid and whispers are grouped into conversations: five minutes of silence ends one. Only the ones where you actually talked are kept, and in /say only the people who talked with you, not the whole city.
-- **Mark the moment.** Press a key (Key Bindings > AddOns > Overheard) or type `/overheard mark` when the conversation gets good. The mark goes into the conversation with the exact time, so you can find it in your VOD in seconds. Add a note: `/overheard mark the night shift story`.
-- **Copy it clean.** Open the window with `/overheard`, pick a conversation and copy the transcript with Ctrl+A, Ctrl+C. Turn on *Hide other players' names* and everyone else becomes Player 1, Player 2…, ready for a video.
+- **Mark the moment.** Press a key (Key Bindings > AddOns > Overheard) or type `/ohf mark` when the conversation gets good. The mark goes into the conversation with the exact time, so you can find it in your VOD in seconds. Add a note: `/overheard mark the night shift story`.
+- **Copy it clean.** Open the window with `/ohf` (or `/overheard`), pick a conversation and copy the transcript with Ctrl+A, Ctrl+C. Turn on *Hide other players' names* and everyone else becomes Player 1, Player 2…, ready for a video.
 - **Chat log always on.** WoW's own chat log (`/chatlog`, saved to `Logs\WoWChatLog.txt`) is turned on every time you log in, so nothing is lost. You can switch that off in the window.
 
 ## Commands
 
 | Command | What it does |
 |---|---|
-| `/overheard` or `/heard` | Open or close the window |
-| `/overheard mark [note]` | Mark this moment |
+| `/overheard`, `/ohf` or `/heard` | Open or close the window |
+| `/overheard mark [note]` (or `/ohf mark`) | Mark this moment |
 | `/overheard log on` / `off` | Turn the chat log on or off now |
 | `/overheard anon on` / `off` | Hide or show other players' names in the window |
 

@@ -275,6 +275,7 @@ end)
 
 SLASH_OVERHEARD1 = "/overheard"
 SLASH_OVERHEARD2 = "/heard"
+SLASH_OVERHEARD3 = "/ohf"
 SlashCmdList.OVERHEARD = function(msg)
   local cmd, rest = (msg or ""):match("^%s*(%S*)%s*(.-)%s*$")
   cmd = cmd:lower()

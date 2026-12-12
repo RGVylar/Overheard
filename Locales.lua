@@ -23,7 +23,7 @@ L.DELETE = "Delete"
 L.MARK_BUTTON = "Mark moment"
 L.MESSAGES = "%d msgs"
 L.HELP = {
-  "/overheard  open or close the window",
+  "/overheard or /ohf  open or close the window",
   "/overheard mark [note]  mark this moment (there's also a key for it in Key Bindings > AddOns)",
   "/overheard log on|off  chat log on or off now",
   "/overheard anon on|off  hide other players' names in the window",
@@ -50,7 +50,7 @@ if loc == "esES" or loc == "esMX" then
   L.MARK_BUTTON = "Marcar momento"
   L.MESSAGES = "%d mensajes"
   L.HELP = {
-    "/overheard  abre o cierra la ventana",
+    "/overheard u /ohf  abre o cierra la ventana",
     "/overheard mark [nota]  marca este momento (también tiene tecla en Atajos > Accesorios)",
     "/overheard log on|off  activa o desactiva ahora el registro del chat",
     "/overheard anon on|off  oculta los nombres de los demás en la ventana",

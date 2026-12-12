@@ -1,0 +1,8 @@
+# What the packager puts in the zip players download: the addon folder "Overheard",
+# without the files that are only for developers.
+package-as: Overheard
+
+ignore:
+  - .github
+  - .pkgmeta
+  - .gitignore

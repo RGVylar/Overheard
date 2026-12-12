@@ -1,0 +1,16 @@
+## Interface: 16001, 11509
+## Title: Overheard
+## Notes: Keeps the conversations you have with other players and lets you mark the good moments while you record or stream
+## Notes-esES: Guarda las conversaciones que tienes con otros jugadores y te deja marcar los buenos momentos mientras grabas o haces directo
+## Notes-esMX: Guarda las conversaciones que tienes con otros jugadores y te deja marcar los buenos momentos mientras grabas o haces directo
+## Author: RGVylar
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+## SavedVariables: OverheardDB
+## AddonCompartmentFunc: Overheard_Toggle
+## X-License: MIT
+
+Locales.lua
+Core.lua
+UI.lua
+Bindings.xml

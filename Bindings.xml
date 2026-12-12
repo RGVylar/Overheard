@@ -1,0 +1,8 @@
+<Bindings>
+	<Binding name="OVERHEARD_MARK" header="OVERHEARD" category="ADDONS">
+		Overheard_Mark()
+	</Binding>
+	<Binding name="OVERHEARD_TOGGLE" category="ADDONS">
+		Overheard_Toggle()
+	</Binding>
+</Bindings>
